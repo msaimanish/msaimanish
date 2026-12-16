@@ -101,6 +101,18 @@ I built Forceboard to track my daily practice without logging solves by hand. An
 **Tech:** JavaScript · HTML · CSS · Codeforces API · Vercel Functions  
 **Repository:** [msaimanish/forceboard](https://github.com/msaimanish/forceboard) · [Live demo](https://forceboard.vercel.app)
 
+### 06 · GHOSTNET
+**Offline incident reporting for connectivity exercises**
+
+I built GHOSTNET to explore how a report can reach a coordinator when the sender and receiver are never online together. Android phones carry encrypted reports between encounters and bring signed updates back to the sender.
+
+- Shared a **Kotlin** protocol between the Android app and a JVM simulator.
+- Built a local **FastAPI and SQLite** coordinator for reviewing reports and tracking acknowledgements.
+- Added a browser replay where you can step through a dropped packet, a successful retry and the return of a review update using simulated data.
+
+**Tech:** Kotlin · Android · Room · Python · FastAPI · SQLite · Next.js  
+**Repository:** [msaimanish/ghostnet](https://github.com/msaimanish/ghostnet) · [Replay demo](https://ghostnet-rust.vercel.app/replay/) · [How I built GHOSTNET](https://msaimanish.tech/blog/how-i-built-ghostnet)
+
 ---
 
 ## Currently Building
