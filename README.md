@@ -88,6 +88,19 @@ An interactive Twitch raid experience that transforms channel handoffs into coll
 **Tech:** Python · Twitch API / EventSub · LLM APIs · Agentic AI  
 **Repository:** [msaimanish/Raid-Relay](https://github.com/msaimanish/Raid-Relay)
 
+### 05 · Forceboard
+**Open-source Codeforces practice dashboard**
+
+I built Forceboard to track my daily practice without logging solves by hand. Anyone can enter a public Codeforces handle and set their own goals.
+
+- Turned accepted submissions into a **solve heatmap**, daily log, and progress toward Easy, Medium, and Hard targets.
+- Added a daily challenge that skips solved problems and adapts to recent solve ratings, with a history of completed challenges and streaks.
+- Built interactive **3D visualizations** of nine data structures, including tries, segment trees, and AVL trees.
+- Added live and upcoming contests with division filters and calendar reminders.
+
+**Tech:** JavaScript · HTML · CSS · Codeforces API · Vercel Functions  
+**Repository:** [msaimanish/forceboard](https://github.com/msaimanish/forceboard) · [Live demo](https://forceboard.vercel.app)
+
 ---
 
 ## Currently Building
