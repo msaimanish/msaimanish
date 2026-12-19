@@ -113,6 +113,18 @@ I built GHOSTNET to explore how a report can reach a coordinator when the sender
 **Tech:** Kotlin · Android · Room · Python · FastAPI · SQLite · Next.js  
 **Repository:** [msaimanish/ghostnet](https://github.com/msaimanish/ghostnet) · [Replay demo](https://ghostnet-rust.vercel.app/replay/) · [How I built GHOSTNET](https://msaimanish.tech/blog/how-i-built-ghostnet)
 
+### 07 · Invoice Reviewer
+**Three-way matching for supplier invoices**
+
+A supplier bills for 50 flanges at ₹120 each. The purchase order says ₹100 each, and the warehouse received 40. I built Invoice Reviewer to catch both discrepancies and show which lines need a closer look.
+
+- Read text PDFs in the browser or use **Gemini** to extract line items from scans.
+- Match invoice lines to purchase orders, ask for confirmation on uncertain matches, and check prices and quantities against the order and goods receipts.
+- Export the reviewed lines and discrepancies as CSV.
+
+**Tech:** JavaScript · PDF.js · Node.js · Gemini · Vercel AI SDK  
+**[Try the demo with sample files](https://invoice-reviewer-rose.vercel.app/)** · [Public GitHub template](https://github.com/msaimanish/invoice-reviewer-template)
+
 ---
 
 ## Currently Building
