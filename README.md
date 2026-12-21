@@ -1,7 +1,7 @@
 <a href="https://msaimanish.tech">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./manish-dark.svg">
-    <img src="./manish.svg" width="100%" alt="Hello, I’m Manish — AI/ML Engineer | Agentic AI | MLOps">
+    <source media="(prefers-color-scheme: dark)" srcset="./signature-dark.svg">
+    <img src="./signature.svg" width="100%" alt="Hello, I’m Manish — AI/ML Engineer | Agentic AI | MLOps">
   </picture>
 </a>
 
@@ -301,7 +301,7 @@ A computer-vision application that identifies and localizes weeds in crop images
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=msaimanish&background=141419&ring=19BFAE&fire=C0A7FF&currStreakLabel=C0A7FF&sideLabels=FCF7EA&dates=C0BCCA&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=msaimanish&background=141419&ring=19BFAE&fire=C0A7FF&currStreakLabel=C0A7FF&sideLabels=FCF7EA&dates=C0BCCA&hide_border=true&sideNums=FCF7EA&currStreakNum=68F4DD&disable_animations=true" alt="GitHub contribution streak" />
 </p>
 
 ### Contribution Activity
