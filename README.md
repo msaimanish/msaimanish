@@ -1,29 +1,23 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/msaimanish/msaimanish/main/aurora-header.svg" width="100%" alt="Manish — AI/ML Engineer, Agentic AI, MLOps" />
-</p>
-
-<h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=C084FC&center=true&vCenter=true&width=850&lines=Building+intelligent+systems;Designing+agentic+workflows;Exploring+NLP%2C+RAG+%26+computer+vision;Engineering+end-to-end+ML+applications" alt="Animated typing introduction" />
-</h3>
-
-<p align="center">
-  <a href="https://msaimanish.tech"><img src="https://img.shields.io/badge/Portfolio-msaimanish.tech-1E1235?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/msaimanish"><img src="https://img.shields.io/badge/GitHub-msaimanish-1E1235?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://linkedin.com/in/msaimanish"><img src="https://img.shields.io/badge/LinkedIn-Connect-1E1235?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:msaimanishreddy123@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-1E1235?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<a href="https://msaimanish.tech">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./manish-dark.svg">
+    <img src="./manish.svg" width="100%" alt="Hello, I’m Manish — AI/ML Engineer | Agentic AI | MLOps">
+  </picture>
+</a>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=msaimanish&style=flat-square&color=6D28D9&label=PROFILE+VIEWS" alt="Profile views" />
+  <strong><a href="https://msaimanish.tech">msaimanish.tech ↗</a></strong> &nbsp; · &nbsp;
+  <a href="https://github.com/msaimanish">GitHub</a> &nbsp; · &nbsp;
+  <a href="https://linkedin.com/in/msaimanish">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:msaimanishreddy123@gmail.com">Email</a>
 </p>
-
----
-
-## About Me
 
 I'm a Computer Science undergraduate at **GITAM University, Hyderabad**, interested in building intelligent systems that bring together machine learning, software engineering, and infrastructure.
 
 I work across AI-powered safety intelligence, agentic systems, NLP, and computer vision. I enjoy developing end-to-end applications—from ML pipelines and backend services to dashboards, databases, and containerized deployments.
+
+<details>
+<summary><strong>What I’m working on and learning</strong></summary>
 
 - Building AI applications with **PyTorch, TensorFlow, and scikit-learn**
 - Developing agentic workflows with **LangGraph, MCP, and LLM APIs**
@@ -32,107 +26,162 @@ I work across AI-powered safety intelligence, agentic systems, NLP, and computer
 - Working with **Docker, Kubernetes, MLflow, and cloud platforms**
 - Strengthening my foundations in algorithms, operating systems, databases, and mathematics
 
----
+</details>
+
+[Projects](#featured-projects)　·　[In progress](#currently-building)　·　[Awards](#awards--hackathons)　·　[Skills](#tech-stack)　·　[Activity](#github-activity)　·　[Education](#education)
 
 ## Featured Projects
 
-### 01 · NexCord
+### `01`  NexCord
+
 **Agentic incident management and resolution for live events**
 
 An agentic incident commander designed to identify scheduling and resource conflicts, analyze incidents, and propose actionable response plans.
+
+[msaimanish/NexCord](https://github.com/msaimanish/NexCord)
+
+<details>
+<summary>Implementation and tech stack</summary>
 
 - Designed an **observe → analyze → approve → execute → verify → recover** workflow.
 - Added human approval before consequential actions, with verification after execution.
 - Integrated **LangGraph** agents with a self-hosted **MCP** server for tool execution.
 - Used **PostgreSQL and pgvector** for persistent application state and semantic retrieval, with an emphasis on auditability and recovery from failed actions.
 
-**Tech:** Python · LangGraph · MCP/FastMCP · PostgreSQL · pgvector  
-**Repository:** [msaimanish/NexCord](https://github.com/msaimanish/NexCord)
+**Tech:** Python · LangGraph · MCP/FastMCP · PostgreSQL · pgvector
 
-### 02 · SIFSentinel
+</details>
+
+### `02`  SIFSentinel
+
 **AI-powered safety intelligence platform**
 
 An AI/NLP platform that identifies potential **Serious Injury and Fatality (SIF) precursors** in incident reports, near-misses, and unsafe-condition reports.
+
+[msaimanish/sifsentinel-final](https://github.com/msaimanish/sifsentinel-final)
+
+<details>
+<summary>Implementation and tech stack</summary>
 
 - Implemented SIF classification, precursor extraction, **IOGP Life-Saving Rule** mapping, and risk-based prioritization.
 - Integrated sentence embeddings with **PostgreSQL/pgvector** to retrieve semantically similar historical reports.
 - Developed an interactive safety analytics dashboard to help teams identify reports requiring attention.
 - Containerized the Next.js frontend, FastAPI backend, PostgreSQL database, and asynchronous ML worker with **Docker Compose**.
 
-**Tech:** Python · scikit-learn · PyTorch · FastAPI · PostgreSQL · pgvector · Next.js · Docker  
-**Repository:** [msaimanish/sifsentinel-final](https://github.com/msaimanish/sifsentinel-final)
+**Tech:** Python · scikit-learn · PyTorch · FastAPI · PostgreSQL · pgvector · Next.js · Docker
 
-### 03 · ClassSense AI
+</details>
+
+### `03`  ClassSense AI
+
 **Real-time classroom attendance and analytics**
 
 A facial-recognition-based system that identifies registered students, automates attendance logging, and supports natural-language attendance analytics.
+
+[msaimanish/ClassSense_AI](https://github.com/msaimanish/ClassSense_AI)
+
+<details>
+<summary>Implementation and tech stack</summary>
 
 - Implemented multi-face detection and deep-learning face embeddings for student recognition.
 - Integrated **MediaPipe**, **TensorFlow/Keras**, and **Google Cloud Firestore** through the Firebase Admin SDK.
 - Built a Flask dashboard for student registration, confidence-based attendance marking, and searchable records.
 - Integrated **Gemini** for natural-language attendance analytics.
 
-**Tech:** Python · MediaPipe · TensorFlow/Keras · Flask · Firestore · Gemini  
-**Repository:** [msaimanish/ClassSense_AI](https://github.com/msaimanish/ClassSense_AI)
+**Tech:** Python · MediaPipe · TensorFlow/Keras · Flask · Firestore · Gemini
 
-### 04 · Raid Relay
+</details>
+
+### `04`  Raid Relay
+
 **AI-powered interactive raid experiences for Twitch communities**
 
 An interactive Twitch raid experience that transforms channel handoffs into collaborative, AI-driven quests. Instead of viewers arriving in an unfamiliar stream without context, Raid Relay gives incoming raiders an immediate shared activity, helping streamers turn the first 60 seconds of a raid into an engaging community experience.
+
+[msaimanish/Raid-Relay](https://github.com/msaimanish/Raid-Relay)
+
+<details>
+<summary>Implementation and tech stack</summary>
 
 - Designed a raid-driven quest system that adapts interactions based on raid size, turning incoming viewers into a collaborative party.
 - Developed an AI-powered quest generation workflow that creates contextual challenges for the receiving streamer and incoming community.
 - Integrated Twitch channel and raid events to coordinate interactions across participating communities.
 - Focused on reducing newcomer friction, encouraging participation, and creating memorable interactions between streamers and their audiences.
 
-**Tech:** Python · Twitch API / EventSub · LLM APIs · Agentic AI  
-**Repository:** [msaimanish/Raid-Relay](https://github.com/msaimanish/Raid-Relay)
+**Tech:** Python · Twitch API / EventSub · LLM APIs · Agentic AI
 
-### 05 · Forceboard
+</details>
+
+### `05`  Forceboard
+
 **Open-source Codeforces practice dashboard**
 
 I built Forceboard to track my daily practice without logging solves by hand. Anyone can enter a public Codeforces handle and set their own goals.
+
+[msaimanish/forceboard](https://github.com/msaimanish/forceboard) · [Live demo](https://forceboard.vercel.app)
+
+<details>
+<summary>Implementation and tech stack</summary>
 
 - Turned accepted submissions into a **solve heatmap**, daily log, and progress toward Easy, Medium, and Hard targets.
 - Added a daily challenge that skips solved problems and adapts to recent solve ratings, with a history of completed challenges and streaks.
 - Built interactive **3D visualizations** of nine data structures, including tries, segment trees, and AVL trees.
 - Added live and upcoming contests with division filters and calendar reminders.
 
-**Tech:** JavaScript · HTML · CSS · Codeforces API · Vercel Functions  
-**Repository:** [msaimanish/forceboard](https://github.com/msaimanish/forceboard) · [Live demo](https://forceboard.vercel.app)
+**Tech:** JavaScript · HTML · CSS · Codeforces API · Vercel Functions
 
-### 06 · GHOSTNET
+</details>
+
+### `06`  GHOSTNET
+
 **Offline incident reporting for connectivity exercises**
 
 I built GHOSTNET to explore how a report can reach a coordinator when the sender and receiver are never online together. Android phones carry encrypted reports between encounters and bring signed updates back to the sender.
+
+[msaimanish/ghostnet](https://github.com/msaimanish/ghostnet) · [Replay demo](https://ghostnet-rust.vercel.app/replay/) · [How I built GHOSTNET](https://msaimanish.tech/blog/how-i-built-ghostnet)
+
+<details>
+<summary>Implementation and tech stack</summary>
 
 - Shared a **Kotlin** protocol between the Android app and a JVM simulator.
 - Built a local **FastAPI and SQLite** coordinator for reviewing reports and tracking acknowledgements.
 - Added a browser replay where you can step through a dropped packet, a successful retry and the return of a review update using simulated data.
 
-**Tech:** Kotlin · Android · Room · Python · FastAPI · SQLite · Next.js  
-**Repository:** [msaimanish/ghostnet](https://github.com/msaimanish/ghostnet) · [Replay demo](https://ghostnet-rust.vercel.app/replay/) · [How I built GHOSTNET](https://msaimanish.tech/blog/how-i-built-ghostnet)
+**Tech:** Kotlin · Android · Room · Python · FastAPI · SQLite · Next.js
 
-### 07 · Invoice Reviewer
+</details>
+
+### `07`  Invoice Reviewer
+
 **Three-way matching for supplier invoices**
 
 A supplier bills for 50 flanges at ₹120 each. The purchase order says ₹100 each, and the warehouse received 40. I built Invoice Reviewer to catch both discrepancies and show which lines need a closer look.
+
+**[Try the demo with sample files](https://invoice-reviewer-rose.vercel.app/)** · [Public GitHub template](https://github.com/msaimanish/invoice-reviewer-template)
+
+<details>
+<summary>Implementation and tech stack</summary>
 
 - Read text PDFs in the browser or use **Gemini** to extract line items from scans.
 - Match invoice lines to purchase orders, ask for confirmation on uncertain matches, and check prices and quantities against the order and goods receipts.
 - Export the reviewed lines and discrepancies as CSV.
 
-**Tech:** JavaScript · PDF.js · Node.js · Gemini · Vercel AI SDK  
-**[Try the demo with sample files](https://invoice-reviewer-rose.vercel.app/)** · [Public GitHub template](https://github.com/msaimanish/invoice-reviewer-template)
+**Tech:** JavaScript · PDF.js · Node.js · Gemini · Vercel AI SDK
 
----
+</details>
 
 ## Currently Building
 
-### 01 · ECHOES
+### `01`  ECHOES
+
 **Autonomous multi-agent village simulation with persistent memory and rumour propagation**
 
 A C++20 simulation engine where NPCs perceive events, form beliefs, remember, and influence each other through gossip, producing emergent social consequences that can be traced and replayed.
+
+[msaimanish/ECHOES](https://github.com/msaimanish/ECHOES)
+
+<details>
+<summary>Implementation and tech stack</summary>
 
 - Designed a **perceive → remember → believe → decide → act** agent loop, combining **utility AI and GOAP planning** with **A\*** navigation.
 - Built a **deterministic fixed-step simulation** on an **ECS (EnTT)** with seeded randomness, an event journal, and replayable scenarios.
@@ -140,21 +189,22 @@ A C++20 simulation engine where NPCs perceive events, form beliefs, remember, an
 - Kept the engine authoritative: LLM and ML components only propose **typed actions**, which C++ validates before they change world state, and the game runs fully without them.
 - Added a **developer inspector** for decision traces, memory retrieval, and social graphs, and evaluated behavior against rule-based baselines across seeded scenarios.
 
-**Tech:** C++20 · EnTT · SFML 3 · SQLite · CMake · vcpkg · GoogleTest  
-**Repository:** [msaimanish/ECHOES](https://github.com/msaimanish/ECHOES)
+**Tech:** C++20 · EnTT · SFML 3 · SQLite · CMake · vcpkg · GoogleTest
 
----
+</details>
 
 ## Open Source
 
 - **Matplotlib:** Contributed a documentation fix to hide the version warning banner on the development documentation pages. [PR #32543](https://github.com/matplotlib/matplotlib/pull/32543) — merged.
 
----
-
 ## Hackathon Projects
 
 ### Slidesmart — EduHacks
+
 An AI-powered educational tool that turns long YouTube videos and text documents into concise, visually engaging presentation slides.
+
+<details>
+<summary>Implementation and tech stack</summary>
 
 - Used **AssemblyAI** and **Azure Text Analytics** for summarization and key-phrase extraction.
 - Worked on a **Stable Diffusion** image-generation pipeline and explored **WebAssembly (Wasm)** for faster inference.
@@ -162,23 +212,35 @@ An AI-powered educational tool that turns long YouTube videos and text documents
 
 **Tech:** Python · Django · AssemblyAI · Azure Text Analytics · Stable Diffusion · Wasm
 
+</details>
+
 ### tPay — NewHacks
+
 A facial-recognition payment authentication prototype designed for campus payments.
+
+<details>
+<summary>Implementation and tech stack</summary>
 
 - Built a transfer-learning pipeline with **MobileNet, TensorFlow, and Keras**, trained on **3,000+ facial images** and negative samples.
 - Integrated recognition into a **Django** application with an SQL database for registration, identity verification, and payment authentication.
 
 **Tech:** Python · TensorFlow/Keras · MobileNet · Django · SQL
 
+</details>
+
 ### Weed Detech — Harvest Hacks
+
 A computer-vision application that identifies and localizes weeds in crop images to support targeted pesticide use.
+
+<details>
+<summary>Implementation and tech stack</summary>
 
 - Developed the **Streamlit** frontend and helped integrate it with the team’s **ConvNeXt** object-detection pipeline.
 - Contributed to integrating a transfer-learned model trained on **Google Cloud TPUs**, returning bounding boxes for detected weeds.
 
 **Tech:** Python · Streamlit · Computer Vision · ConvNeXt · Google Cloud TPUs
 
----
+</details>
 
 ## Awards & Hackathons
 
@@ -189,8 +251,6 @@ A computer-vision application that identifies and localizes weeds in crop images
 | **Nov 2022** | NewHacks · Major League Hacking (MLH) | **Synopsys Smart Everything Sponsor Prize** | tPay |
 | **Nov 2022** | Harvest Hacks · Major League Hacking (MLH) | **2nd Place Overall** | Weed Detech |
 
----
-
 ## Experience & Leadership
 
 **G-ELECTRA Tech Club — GITAM University**  
@@ -199,8 +259,6 @@ A computer-vision application that identifies and localizes weeds in crop images
 - Led development of two websites for tech-fest promotion, event information, and participant engagement.
 - Collaborated with a team to integrate interactive 3D features and build responsive web experiences.
 - Improved rendering performance, UI responsiveness, and cross-device compatibility.
-
----
 
 ## Tech Stack
 
@@ -231,17 +289,19 @@ A computer-vision application that identifies and localizes weeds in crop images
   **Computer Science:** Data Structures & Algorithms · Object-Oriented Programming · Operating Systems · DBMS
 </details>
 
----
-
 ## GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=msaimanish&show_icons=true&include_all_commits=true&bg_color=09090F&title_color=C084FC&text_color=E9D5FF&icon_color=6D28D9&hide_border=true&rank_icon=github" alt="Manish's GitHub statistics" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=msaimanish&layout=compact&langs_count=8&bg_color=09090F&title_color=C084FC&text_color=E9D5FF&hide_border=true" alt="Most used programming languages" />
+  <img src="https://komarev.com/ghpvc/?username=msaimanish&style=flat-square&color=583CB1&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=msaimanish&background=09090F&ring=6D28D9&fire=C084FC&currStreakLabel=C084FC&sideLabels=E9D5FF&dates=A78BFA&hide_border=true" alt="GitHub contribution streak" />
+  <img width="53%" src="https://github-stats-extended.vercel.app/api?username=msaimanish&show_icons=true&include_all_commits=true&bg_color=141419&title_color=C0A7FF&text_color=FCF7EA&icon_color=19BFAE&hide_border=true&rank_icon=github" alt="Manish's GitHub statistics" />
+  <img width="45%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=msaimanish&layout=compact&langs_count=8&bg_color=141419&title_color=C0A7FF&text_color=FCF7EA&hide_border=true" alt="Most used programming languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=msaimanish&background=141419&ring=19BFAE&fire=C0A7FF&currStreakLabel=C0A7FF&sideLabels=FCF7EA&dates=C0BCCA&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
 ### Contribution Activity
@@ -263,8 +323,6 @@ A computer-vision application that identifies and localizes weeds in crop images
   </picture>
 </p>
 
----
-
 ## Education
 
 **GITAM University — Hyderabad, India**  
@@ -280,5 +338,7 @@ Relevant coursework: Data Structures, Design and Analysis of Algorithms, Operati
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:2E1065,100:6D28D9&height=120&section=footer" width="100%" alt="Decorative footer wave" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=9271FD&center=true&vCenter=true&width=850&lines=Building+intelligent+systems;Designing+agentic+workflows;Exploring+NLP%2C+RAG+%26+computer+vision;Engineering+end-to-end+ML+applications" alt="Building intelligent systems · Designing agentic workflows · Exploring NLP, RAG &amp; computer vision · Engineering end-to-end ML applications" />
 </p>
+
+<p align="center"><a href="https://msaimanish.tech">Visit my portfolio ↗</a> &nbsp; · &nbsp; <a href="mailto:msaimanishreddy123@gmail.com">Get in touch</a></p>
