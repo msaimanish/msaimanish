@@ -21,8 +21,8 @@ jobs:
         with:
           github_user_name: msaimanish
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=#17102f&color_dots=#ece6fb,#c9b6fa,#9f83ee,#6d43dc,#0fa893
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#fffaf4&color_dots=#1b1436,#432f86,#6d43dc,#9160ff,#7cf0d6
 
       - name: Publish snake to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
