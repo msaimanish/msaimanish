@@ -1,29 +1,6 @@
-<p align="center">
-  <a href="https://www.msaimanish.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Manish"></picture></a>
-</p>
+<p align="center"><a href="https://www.msaimanish.tech">Website</a> &nbsp;&nbsp;&nbsp; <a href="https://drive.google.com/file/d/1NwHeAfLlHy0C4XLX3pwSqAOSp6fMOiTP/view">Resume</a> &nbsp;&nbsp;&nbsp; <a href="https://www.msaimanish.tech/blog">Blog</a> &nbsp;&nbsp;&nbsp; <a href="https://www.linkedin.com/in/msaimanish/">LinkedIn</a> &nbsp;&nbsp;&nbsp; <a href="https://x.com/msaimanish">X</a></p>
 
-<p align="center">
-  I build things, break things, learn new things, and occasionally make something cool.<br>
-  AI intern at Smartshopz and Computer Science student at GITAM University, Hyderabad.
-</p>
-
-<p align="center">
-  <a href="https://www.msaimanish.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-website-dark.svg"><img src="assets/link-website-light.svg" alt="Visit my website"></picture></a>
-  <a href="https://drive.google.com/file/d/1NwHeAfLlHy0C4XLX3pwSqAOSp6fMOiTP/view"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-resume-dark.svg"><img src="assets/link-resume-light.svg" alt="Resume"></picture></a>
-  <a href="https://www.linkedin.com/in/msaimanish/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" alt="LinkedIn"></picture></a>
-  <a href="mailto:msaimanishreddy123@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" alt="Email"></picture></a>
-</p>
-
-## Things I've been building
-
-<p align="center">
-  <a href="https://github.com/msaimanish/NexCord"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nexcord-dark.svg"><img src="assets/nexcord-light.svg" width="415" alt="NexCord: untangles event clashes, with your approval"></picture></a>
-  <a href="https://github.com/msaimanish/invoice-reviewer-template"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/invoice-reviewer-dark.svg"><img src="assets/invoice-reviewer-light.svg" width="415" alt="Invoice Reviewer: catches wrong prices and short deliveries"></picture></a>
-  <a href="https://github.com/msaimanish/maun"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/maun-dark.svg"><img src="assets/maun-light.svg" width="415" alt="Maun: a Hindi voice game played with your silence"></picture></a>
-  <a href="https://github.com/msaimanish/ghostnet"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ghostnet-dark.svg"><img src="assets/ghostnet-light.svg" width="415" alt="GHOSTNET: carries reports between phones that are offline"></picture></a>
-  <a href="https://github.com/msaimanish/forceboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/forceboard-dark.svg"><img src="assets/forceboard-light.svg" width="415" alt="Forceboard: tracks Codeforces practice without a to-do list"></picture></a>
-  <a href="https://github.com/msaimanish/sifsentinel-final"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sifsentinel-dark.svg"><img src="assets/sifsentinel-light.svg" width="415" alt="SIFSentinel: spots the near misses that could turn serious"></picture></a>
-</p>
+<p><a href="https://www.msaimanish.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/line-name-dark.svg"><img src="assets/line-name-light.svg" width="100%" align="top" alt="Manish. I build things, break things, learn new things, and occasionally make something cool."></picture></a><a href="https://github.com/msaimanish/NexCord"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/line-nexcord-dark.svg"><img src="assets/line-nexcord-light.svg" width="100%" align="top" alt="NexCord finds clashing event bookings and fixes them once you approve."></picture></a><a href="https://github.com/msaimanish/invoice-reviewer-template"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/line-invoice-dark.svg"><img src="assets/line-invoice-light.svg" width="100%" align="top" alt="Invoice Reviewer catches the wrong price before anyone pays the bill."></picture></a><a href="https://github.com/msaimanish/maun"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/line-maun-dark.svg"><img src="assets/line-maun-light.svg" width="100%" align="top" alt="Maun is a Hindi voice game. Stay silent while the ghost tells his tales."></picture></a><a href="https://github.com/msaimanish/ghostnet"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/line-ghostnet-dark.svg"><img src="assets/line-ghostnet-light.svg" width="100%" align="top" alt="GHOSTNET passes reports from phone to phone when there’s no signal."></picture></a><a href="https://github.com/msaimanish/forceboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/line-forceboard-dark.svg"><img src="assets/line-forceboard-light.svg" width="100%" align="top" alt="Forceboard fills in your Codeforces practice, one solve at a time."></picture></a><a href="https://github.com/msaimanish/sifsentinel-final"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/line-sifsentinel-dark.svg"><img src="assets/line-sifsentinel-light.svg" width="100%" align="top" alt="SIFSentinel spots the near misses that could have been serious injuries."></picture></a><a href="mailto:msaimanishreddy123@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/line-hello-dark.svg"><img src="assets/line-hello-light.svg" width="100%" align="top" alt="Say hello by email."></picture></a></p>
 
 **Try them now:** [play Maun](https://maun-five.vercel.app), [check a sample invoice](https://invoice-reviewer-rose.vercel.app), [open Forceboard](https://forceboard.vercel.app) or [replay a GHOSTNET delivery](https://ghostnet-rust.vercel.app/replay/).
 
@@ -52,6 +29,10 @@
 - [ECHOES](https://github.com/msaimanish/ECHOES), in progress, is a C++20 village simulation where characters remember, gossip and get things wrong.
 
 </details>
+
+## Right now
+
+I'm an AI intern at Smartshopz, working on computer vision and backend reliability for e-commerce, and a Computer Science student at GITAM University in Hyderabad, graduating in 2028.
 
 ## Open source
 
